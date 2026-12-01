@@ -63,6 +63,21 @@ window.portfolioContent = {
   ],
   projects: [
     {
+      icon: "trend",
+      title: "Risk-Based Fraud Review — Deacon Financial Services Analytics Challenge",
+      categories: ["Machine Learning", "Fraud Analytics", "Storytelling"],
+      dates: "MSBA Team Project, Fall 2026",
+      problem: "After Deacon Financial Services launched a $200 New Money Bonus, applications grew 5x and confirmed fraud grew 7x, pushing monthly fraud costs to about 8x pre-campaign levels. DFS's legacy fraud score (AUC 0.605) auto-approved 7 in 10 confirmed frauds, while 9 in 10 applicants it sent to manual review were legitimate.",
+      approach: "Built a 15-signal logistic regression (selected from 47 candidates via VIF screening and cross-validated backward selection) trained on 174K applications and tested out-of-time on Aug–Sep 2026. Designed a policy that flags the riskiest 12% for triage and review and holds the bonus on risky accounts, with sensitivity analysis, a fair-lending check, and a four-step rollout plan. Built the storyboard for the team's final presentation to the steering committee.",
+      tools: ["Python", "Logistic Regression", "Out-of-Time Validation", "Cost-Benefit Modelling", "Data Storytelling"],
+      link: "writing/Team_10_DFS_Fraud_Review.pdf",
+      linkLabel: "View the final deck →",
+      metrics: [
+        { value: "0.864", label: "AUC vs. 0.605 for DFS's current model" },
+        { value: "~$3M", label: "Estimated annual savings, with half the manual reviews" }
+      ]
+    },
+    {
       icon: "chart",
       title: "Diamond Price Analytics",
       categories: ["Statistics", "GitHub"],
@@ -132,6 +147,14 @@ window.portfolioContent = {
     }
   ],
   writing: [
+    {
+      title: "Targeted Advertising: Value or Manipulation? A Joint Recommendation",
+      type: "Joint Paper with Arham Ahanaf — BAN 6010, Wake Forest University",
+      date: "December 2026",
+      blurb: "Weighed two opposing positions on algorithmic ad targeting through utilitarian, justice, Kantian, and data-stewardship lenses, arguing that intent-based targeting creates real value while targeting based on inferred emotional or financial vulnerability fails every framework. Recommended a policy that keeps targeted ads legal but bans vulnerability targeting, requires meaningful consent and ad-level transparency, and treats data holders as stewards.",
+      fileUrl: "writing/Joint_Final_Paper.docx",
+      fileLabel: "Read the full paper →"
+    },
     {
       title: "Bollywood as a Tool of Political Messaging in Contemporary India",
       type: "Term Paper — POL 241, Wake Forest University",
