@@ -31,7 +31,7 @@ window.portfolioContent = {
       role: "Marketing (Part-Time)",
       company: "Steward",
       location: "Remote",
-      dates: "May 2026 – Present",
+      dates: "May 2026 – Aug 2026",
       summary: [
         "Developed and delivered investor pitch decks for 10+ fundraising calls, translating market and product data into a compelling narrative that supported the founder’s capital-raising strategy.",
         "Designed a structured beta-testing methodology spanning 3 age groups and ~10 localities to capture cross-demographic user feedback, translating findings into a prioritized engineering roadmap.",
