@@ -79,6 +79,21 @@ window.portfolioContent = {
     },
     {
       icon: "chart",
+      title: "Gridline Motorsport 2027 Product Review Dashboard",
+      categories: ["Dashboard", "Sports Analytics", "Streamlit"],
+      dates: "MSBA Team Project, Fall 2026",
+      problem: "Gridline's Head of Product had to choose which F1 data package to build next: a qualifying package or a race-day package covering pit stops and reliability. Both camps were arguing from anecdotes, and the numbers had to match the official championship standings.",
+      approach: "Built an interactive Streamlit dashboard on the Gridline database for the December 14 product review. It tests whether starting position decides the finish, whether reliability still matters, whether faster pit stops lead to better results, and how concentrated and lasting team success is, to show which teams are the real market.",
+      tools: ["Python", "Streamlit", "SQL", "Data Visualization"],
+      link: "https://forest-team-10-gridline-motorsports.streamlit.app",
+      linkLabel: "View the live dashboard →",
+      metrics: [
+        { value: "4", label: "Business questions answered for the product review" },
+        { value: "2", label: "Data packages compared: qualifying vs. race-day" }
+      ]
+    },
+    {
+      icon: "chart",
       title: "Diamond Price Analytics",
       categories: ["Statistics", "GitHub"],
       dates: "MSBA Coursework, 2026",
